@@ -110,7 +110,7 @@ class ITUser(StrictBaseModel):
     itsystem: UUID
     person: UUID | None
     org_unit: UUID | None
-    engagements: list[UUID] = []
+    engagements: frozenset[UUID] = frozenset()
     validity: Validity
 
 

@@ -58,7 +58,7 @@ async def test_load_it_user(
     )
     assert result is not None
     assert result.dict(exclude_none=True) == {
-        "engagements": [],
+        "engagements": frozenset(),
         "itsystem": adtitle,
         "person": mo_person,
         "user_key": title,
